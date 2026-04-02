@@ -1,0 +1,24 @@
+{
+  "emojis": [
+    {"name": "star", "display_name": "⭐ Star", "category": "shapes", "image": "star.png"},
+    {"name": "heart", "display_name": "❤️ Heart", "category": "symbols", "image": "heart.png"},
+    {"name": "smiley", "display_name": "😀 Smiley", "category": "faces", "image": "smiley.png"},
+    {"name": "sun", "display_name": "☀️ Sun", "category": "nature", "image": "sun.png"},
+    {"name": "moon", "display_name": "🌙 Moon", "category": "nature", "image": "moon.png"},
+    {"name": "lightning", "display_name": "⚡ Lightning", "category": "nature", "image": "lightning.png"},
+    {"name": "fire", "display_name": "🔥 Fire", "category": "nature", "image": "fire.png"},
+    {"name": "house", "display_name": "🏠 House", "category": "objects", "image": "house.png"},
+    {"name": "tree", "display_name": "🌳 Tree", "category": "nature", "image": "tree.png"},
+    {"name": "flower", "display_name": "🌸 Flower", "category": "nature", "image": "flower.png"},
+    {"name": "checkmark", "display_name": "✅ Checkmark", "category": "symbols", "image": "checkmark.png"},
+    {"name": "x_mark", "display_name": "❌ X Mark", "category": "symbols", "image": "x_mark.png"},
+    {"name": "arrow_up", "display_name": "⬆️ Arrow Up", "category": "shapes", "image": "arrow_up.png"},
+    {"name": "triangle", "display_name": "🔺 Triangle", "category": "shapes", "image": "triangle.png"},
+    {"name": "diamond", "display_name": "💎 Diamond", "category": "shapes", "image": "diamond.png"},
+    {"name": "bell", "display_name": "🔔 Bell", "category": "objects", "image": "bell.png"},
+    {"name": "umbrella", "display_name": "☂️ Umbrella", "category": "objects", "image": "umbrella.png"},
+    {"name": "lightbulb", "display_name": "💡 Lightbulb", "category": "objects", "image": "lightbulb.png"},
+    {"name": "music_note", "display_name": "🎵 Music Note", "category": "symbols", "image": "music_note.png"},
+    {"name": "snowflake", "display_name": "❄️ Snowflake", "category": "nature", "image": "snowflake.png"}
+  ]
+}

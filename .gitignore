@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+node_modules/
+dist/
+.vite/
+.DS_Store
